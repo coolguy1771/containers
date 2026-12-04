@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM docker.io/library/alpine:3.24
+FROM docker.io/library/alpine:3.25
 ARG VERSION
 
 ENV DELUGE_BIN="deluged" \
