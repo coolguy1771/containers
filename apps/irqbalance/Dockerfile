@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM docker.io/library/alpine:3.24
+FROM docker.io/library/alpine:3.25
 ARG VERSION
 # hadolint ignore=DL3002
 USER root
